@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -34,7 +34,7 @@
       <span class="logo__name">clinéo</span>
     </a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="#exemple">Exemple</a>
+      <a href="#exemple">Exemples</a>
       <a href="#methode">Méthode</a>
       <a href="#engagements">Engagements</a>
       <a href="#questions">Questions</a>
@@ -51,7 +51,7 @@
         <p class="hero__lead" data-reveal style="--d:.5s">Kinésithérapeutes, psychologues, dentistes, médecins : nous créons des sites calmes, clairs et rapides, en français et en arabe, qui présentent votre cabinet comme vos patients le connaissent déjà.</p>
         <div class="hero__ctas" data-reveal style="--d:.65s">
           <a class="btn" href="#contact" data-magnetic><span>Parler de mon cabinet</span></a>
-          <a class="link" href="#exemple">Voir un exemple <span aria-hidden="true">↓</span></a>
+          <a class="link" href="#exemple">Voir nos exemples <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero__visual" data-reveal style="--d:.35s">
@@ -101,10 +101,19 @@
     <!-- EXEMPLE -->
     <section class="showcase" id="exemple">
       <div class="section-head section-head--light">
-        <p class="eyebrow" data-reveal>Exemple de réalisation</p>
-        <h2 class="h2" data-split>Un site calme, <em>clair, rapide.</em></h2>
-        <p class="showcase__lead" data-reveal>Le Cabinet Noor est un cabinet de kinésithérapie fictif, créé pour montrer notre travail : animations douces, lecture confortable, version arabe complète.</p>
+        <p class="eyebrow" data-reveal>Exemples de réalisation</p>
+        <h2 class="h2" data-split>Deux cabinets, <em>deux ambiances.</em></h2>
+        <p class="showcase__lead" data-reveal>Chaque site est dessiné pour sa spécialité. Ces deux cabinets sont fictifs, créés pour montrer notre travail : animations douces, lecture confortable, version arabe complète.</p>
       </div>
+
+      <article class="project">
+      <header class="project__head" data-reveal>
+        <span class="project__num">01</span>
+        <div>
+          <h3 class="project__title">Cabinet Noor</h3>
+          <p class="project__meta">Kinésithérapie · Français et arabe</p>
+        </div>
+      </header>
       <div class="showcase__stage">
         <figure class="device device--browser" data-reveal data-parallax="0.03">
           <div class="device__bar"><i></i><i></i><i></i><span>cabinet-noor.ma</span></div>
@@ -122,9 +131,40 @@
         </div>
       </div>
       <div class="showcase__foot" data-reveal>
-        <a class="btn btn--light" href="https://bouihyahya.github.io/site-modele-sante/" target="_blank" rel="noopener" data-magnetic><span>Visiter le site de démonstration ↗</span></a>
+        <a class="btn btn--light" href="https://bouihyahya.github.io/site-modele-sante/" target="_blank" rel="noopener" data-magnetic><span>Visiter le Cabinet Noor ↗</span></a>
         <p class="note">Site de démonstration · cabinet et praticien fictifs.</p>
       </div>
+      </article>
+
+      <article class="project project--flip">
+      <header class="project__head" data-reveal>
+        <span class="project__num">02</span>
+        <div>
+          <h3 class="project__title">Inès Lamrani</h3>
+          <p class="project__meta">Psychologie clinique · Français et arabe</p>
+        </div>
+      </header>
+      <div class="showcase__stage">
+        <figure class="device device--browser" data-reveal data-parallax="0.03">
+          <div class="device__bar"><i></i><i></i><i></i><span>ines-lamrani-psy.ma</span></div>
+          <img src="images/psy-desktop.webp" width="1440" height="900" alt="Site de démonstration d'une psychologue sur ordinateur" loading="lazy">
+        </figure>
+        <div class="showcase__phones">
+          <figure class="device device--phone" data-reveal data-parallax="-0.06">
+            <img src="images/psy-mobile-fr.webp" width="600" height="1299" alt="Version française sur téléphone" loading="lazy">
+            <figcaption>Français</figcaption>
+          </figure>
+          <figure class="device device--phone" data-reveal style="--d:.12s" data-parallax="-0.1">
+            <img src="images/psy-mobile-ar.webp" width="600" height="1299" alt="Version arabe sur téléphone, lecture de droite à gauche" loading="lazy">
+            <figcaption>العربية</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="showcase__foot" data-reveal>
+        <a class="btn btn--light" href="https://bouihyahya.github.io/site-test-psy/" target="_blank" rel="noopener" data-magnetic><span>Visiter le site d'Inès Lamrani ↗</span></a>
+        <p class="note">Site de démonstration · praticienne et cabinet fictifs.</p>
+      </div>
+      </article>
     </section>
 
     <!-- ENGAGEMENTS -->
@@ -202,7 +242,7 @@
       <li><a href="https://www.facebook.com/clineo.ma" target="_blank" rel="noopener">Facebook</a></li>
       <li><a href="https://www.tiktok.com/@clineo.ma" target="_blank" rel="noopener">TikTok</a></li>
     </ul>
-    <p class="footer__legal">© <span data-year>2026</span> Clinéo. Ce site ne dépose aucun cookie et ne contient aucun formulaire. Le Cabinet Noor présenté en exemple est fictif. Hébergement : GitHub Pages (GitHub Inc., San Francisco, États-Unis).</p>
+    <p class="footer__legal">© <span data-year>2026</span> Clinéo. Ce site ne dépose aucun cookie et ne contient aucun formulaire. Le Cabinet Noor et le cabinet d’Inès Lamrani présentés en exemple sont fictifs. Hébergement : GitHub Pages (GitHub Inc., San Francisco, États-Unis).</p>
   </footer>
 
   <div class="mbar" data-mbar>

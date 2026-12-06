@@ -172,6 +172,14 @@ figure { margin: 0; }
 figcaption { text-align: center; margin-top: 14px; font-size: 13px; letter-spacing: .06em; color: rgba(245, 241, 234, .65); }
 .showcase__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: clamp(50px, 6vw, 80px); }
 .note { font-size: 13px; color: rgba(245, 241, 234, .55); }
+.project { margin-top: clamp(60px, 8vw, 110px); }
+.project + .project { padding-top: clamp(60px, 8vw, 110px); border-top: 1px solid rgba(245, 241, 234, .14); }
+.project__head { display: flex; align-items: baseline; gap: 22px; margin-bottom: clamp(30px, 4vw, 50px); }
+.project__num { font: 400 15px/1 var(--serif); color: var(--coral); }
+.project__title { font: 400 clamp(28px, 3vw, 40px)/1.1 var(--serif); letter-spacing: -.01em; }
+.project__meta { margin-top: 8px; font-size: 14px; letter-spacing: .04em; color: rgba(245, 241, 234, .65); }
+.project--flip .showcase__stage { grid-template-columns: 1fr 1.7fr; }
+.project--flip .showcase__phones { order: -1; }
 
 /* ---------- Engagements ---------- */
 .engagements { background: var(--green); color: var(--cream); padding: 0 var(--pad) clamp(100px, 12vw, 170px); }
@@ -251,7 +259,8 @@ figcaption { text-align: center; margin-top: 14px; font-size: 13px; letter-spaci
   .features__list li, .features__list li:not(:nth-child(3n+1)) { padding: 32px 24px 36px 0; border-left: 0; }
   .features__list li:nth-child(even) { padding-left: 24px; border-left: 1px solid var(--line); }
   .engagements__grid { grid-template-columns: 1fr 1fr; }
-  .showcase__stage { grid-template-columns: 1fr; }
+  .showcase__stage, .project--flip .showcase__stage { grid-template-columns: 1fr; }
+  .project--flip .showcase__phones { order: 0; }
   .showcase__phones { max-width: 460px; margin-inline: auto; }
   .faq { grid-template-columns: 1fr; gap: 0; }
 }
